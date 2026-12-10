@@ -4,7 +4,7 @@ let L=(()=>{try{return localStorage.getItem('uvaii-br-'+D.id)||D.lang}catch(e){r
 const t=x=>Array.isArray(x)?(L=='ar'?x[1]:x[0]):x;
 const ic=(n,s)=>{const v=ICONS[n]||ICONS['circle'];return s?v.replace('<svg ','<svg style="'+s+'" '):v};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const LOGO='<svg width="24" height="24" viewBox="0 0 26 26"><path d="M3 4h7l5 9-5 9H3l5-9z" fill="#E8661C"/><path d="M13 4h7l3 5.4-4.6 8.3z" fill="#F7A15A"/></svg>';
+const LOGO='<svg width="30" height="24" viewBox="0 0 195 156" role="img" aria-label="UVAII"><path d="M55 0H107V51L65 84V41H0Z" fill="#FE5300"/><path d="M194 0V54L65 155V102Z" fill="#FE5300"/></svg>';
 const MAIL=()=>'https://calendar.app.google/ag5aUw5a8vAUa6hF8';
 function routeG(){const ar=L=='ar';const X=v=>v[0]*1.02+250,Y=v=>v[1]*1.02+4;
 const lab=(x,y,txt,anc)=>`<text x="${x}" y="${y}" text-anchor="${anc}" font-size="22" font-weight="700" fill="#0F1729" ${ar?'direction="rtl"':''} style="paint-order:stroke;stroke:#fff;stroke-width:4px">${txt}</text>`;
