@@ -4,7 +4,7 @@ let L=(()=>{try{return localStorage.getItem('uvaii-br-'+D.id)||D.lang}catch(e){r
 const t=x=>Array.isArray(x)?(L=='ar'?x[1]:x[0]):x;
 const ic=(n,s)=>{const v=ICONS[n]||ICONS['circle'];return s?v.replace('<svg ','<svg style="'+s+'" '):v};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const LOGO='<svg width="24" height="24" viewBox="0 0 26 26"><path d="M3 4h7l5 9-5 9H3l5-9z" fill="#E8661C"/><path d="M13 4h7l3 5.4-4.6 8.3z" fill="#F7A15A"/></svg>';
+const LOGO='<svg width="30" height="24" viewBox="0 0 195 156" role="img" aria-label="UVAII"><path d="M55 0H107V51L65 84V41H0Z" fill="#EB5F2A"/><path d="M194 0V54L65 155V102Z" fill="#EB5F2A"/></svg>';
 const MAIL=()=>'https://calendar.app.google/ag5aUw5a8vAUa6hF8';
 function route(){const ar=L=='ar';const kx=v=>v[0]*.92+10,ky=v=>v[1]*.92+20,mx=v=>v[0]*.72+640,my=v=>v[1]*.72+70;
 const R=MAPS.kc.Riyadh,J=MAPS.kc.Jeddah,Dm=MAPS.kc.Dammam,KL=MAPS.mc.Selangor;const s=[mx(KL),my(KL)],e=[kx(R),ky(R)];const path=`M${s[0]} ${s[1]} C ${s[0]-120} ${s[1]-330}, ${e[0]+220} ${e[1]-260}, ${e[0]} ${e[1]}`;
