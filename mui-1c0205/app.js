@@ -64,7 +64,7 @@ function makeCfg(S){const D=DEF[S.kind];const c=Object.assign({},D,S);c.cases=(S
 
 const SPECS={};
 function AG(o){return Object.assign({kind:"agents",agentName:["AI agent","الوكيل الذكي"],botName:["Ask the AI","اسألوا الذكاء الاصطناعي"]},o)}
-SPECS.l006=AG({id:"l006",lang:"en",short:["MUI Group","مجموعة MUI"],name:["MUI Group","مجموعة MUI"],url:"ai.muigroup.uvaii.app",
+SPECS.l006=AG({id:"l006",lang:"en",short:["MUI Group","مجموعة MUI"],name:["MUI Group","مجموعة MUI"],url:"ai.muigroup.uvaiivs.com",
 h1a:["AI behind MUI's","ذكاء اصطناعي خلف"],h1b:["renewed focus","تركيز MUI الجديد"],
 sub:["MUI is refocusing on its core businesses. The fastest way to show results is one unit done properly: we start in hospitality with an agent that answers and routes guest requests, measured against today's numbers, then copy it across the group.","تعيد MUI تركيزها على أعمالها الأساسية. وأسرع طريق لإظهار النتائج وحدة واحدة تُنفّذ بإتقان: نبدأ بالضيافة بوكيل يرد على طلبات النزلاء ويوجّهها، ونقيسه مقابل أرقام اليوم، ثم نعمّمه على المجموعة."],
 offer:[["scan-search",["What we build","ما نبنيه"],["An AI Opportunity Scan across the core units, then one pilot agent","مسح فرص الذكاء الاصطناعي للوحدات الأساسية، ثم وكيل تجريبي"]],["shield-check",["How it is controlled","آلية التحكم"],["Staff approve every reply; every step is logged","يعتمد الموظفون كل رد، وكل خطوة مسجّلة"]],["user-check",["What we need from you","ما نحتاجه منكم"],["A group sponsor, one hotel team, read access to agreed data","راعٍ من المجموعة، وفريق فندق واحد، وصلاحية قراءة للبيانات"]],["calendar-check",["Timeline","الجدول الزمني"],["Set with you after discovery and our team's analysis, not assumed upfront","يُحدد معكم بعد مرحلة الاكتشاف وتحليل فريقنا، دون افتراض مسبق"]]],

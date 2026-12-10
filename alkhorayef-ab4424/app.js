@@ -64,7 +64,7 @@ function makeCfg(S){const D=DEF[S.kind];const c=Object.assign({},D,S);c.cases=(S
 
 const SPECS={};
 function AG(o){return Object.assign({kind:"agents",agentName:["AI agent","الوكيل الذكي"],botName:["Ask the AI","اسألوا الذكاء الاصطناعي"]},o)}
-SPECS.g004=AG({id:"g004",lang:"ar",short:["Alkhorayef","الخريف"],name:["Alkhorayef Group","مجموعة الخريف"],url:"ai.alkhorayef.uvaii.app",
+SPECS.g004=AG({id:"g004",lang:"ar",short:["Alkhorayef","الخريف"],name:["Alkhorayef Group","مجموعة الخريف"],url:"ai.alkhorayef.uvaiivs.com",
 h1a:["AI that the next","ذكاء اصطناعي"],h1b:["generation can own","يملكه الجيل القادم"],
 sub:["Alkhorayef is preparing a management transition while investing in new technology. We propose an AI scan of one industrial unit and a field-service agent that plans technician visits from equipment data, a project the next generation can lead and measure.","تستعد مجموعة الخريف لانتقال إداري بالتوازي مع الاستثمار في التقنية. نقترح مسحاً للذكاء الاصطناعي في وحدة صناعية واحدة، ووكيلاً للخدمة الميدانية يخطط زيارات الفنيين من بيانات المعدات، مشروعاً يقوده الجيل القادم ويقيسه."],
 offer:[["scan-search",["What we build","ما نبنيه"],["A scan of one industrial unit, then a field-service agent","مسح وحدة صناعية واحدة، ثم وكيل الخدمة الميدانية"]],["shield-check",["How it is controlled","آلية التحكم"],["Field supervisors approve every visit","يعتمد المشرفون الميدانيون كل زيارة"]],["user-check",["What we need from you","ما نحتاجه منكم"],["A next-generation sponsor, one unit, equipment data","راعٍ من الجيل القادم، ووحدة واحدة، وبيانات المعدات"]],["calendar-check",["Timeline","الجدول الزمني"],["Set with you after discovery and our team's analysis, not assumed upfront","يُحدد معكم بعد مرحلة الاكتشاف وتحليل فريقنا، دون افتراض مسبق"]]],

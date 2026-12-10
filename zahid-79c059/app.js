@@ -1,6 +1,6 @@
 
 const CFG={id:"g001",lang:"ar",kind:"agents",c:"#1E3A6E",c2:"#5B7DB8",
-short:["Zahid Group","مجموعة زاهد"],name:["Zahid Group","مجموعة زاهد"],url:"agents.zahid.uvaii.app",
+short:["Zahid Group","مجموعة زاهد"],name:["Zahid Group","مجموعة زاهد"],url:"agents.zahid.uvaiivs.com",
 h1a:["AI agents on","وكلاء ذكاء اصطناعي على"],h1b:["your new data platform","منصة بياناتكم الجديدة"],
 sub:["Zahid is building its data foundation on Snowflake. The next step is AI that does real work on it. We start with one business stream: an agent that prepares service quotes and technician bookings, with your staff approving every one.","تبني زاهد أساس بياناتها على Snowflake. الخطوة التالية ذكاء اصطناعي يؤدي عملاً فعلياً عليها. نبدأ بقطاع أعمال واحد: وكيل يُعدّ عروض الصيانة ومواعيد الفنيين، ويعتمد موظفوكم كل عرض قبل إرساله."],
 offer:[["scan-search",["What we build","ما نبنيه"],["An AI Opportunity Scan, then one pilot agent built end to end","مسح فرص الذكاء الاصطناعي، ثم وكيل تجريبي يُبنى بالكامل"]],["shield-check",["How it is controlled","آلية التحكم"],["Staff approve every action; every step is in an audit log","يعتمد الموظفون كل إجراء، وكل خطوة في سجل تدقيق"]],["user-check",["What we need from you","ما نحتاجه منكم"],["A sponsor, the Digital Solutions team, read access to agreed data","راعٍ، وفريق الحلول الرقمية، وصلاحية قراءة للبيانات المتفق عليها"]],["calendar-check",["Timeline","الجدول الزمني"],["Set with you after discovery and our team's analysis, not assumed upfront","يُحدد معكم بعد مرحلة الاكتشاف وتحليل فريقنا، دون افتراض مسبق"]]],

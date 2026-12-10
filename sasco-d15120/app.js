@@ -64,7 +64,7 @@ function makeCfg(S){const D=DEF[S.kind];const c=Object.assign({},D,S);c.cases=(S
 
 const SPECS={};
 function AG(o){return Object.assign({kind:"agents",agentName:["AI agent","الوكيل الذكي"],botName:["Ask the AI","اسألوا الذكاء الاصطناعي"]},o)}
-SPECS.g003=AG({id:"g003",lang:"ar",short:["SASCO","ساسكو"],name:["SASCO","ساسكو"],url:"fleet.sasco.uvaii.app",
+SPECS.g003=AG({id:"g003",lang:"ar",short:["SASCO","ساسكو"],name:["SASCO","ساسكو"],url:"fleet.sasco.uvaiivs.com",
 h1a:["Fewer breakdowns,","أعطال أقل"],h1b:["with AI in the fleet","بالذكاء الاصطناعي في الأسطول"],
 sub:["SASCO has a new CEO since 1 August 2026. A strong early result: an agent that predicts part failures across the fleet, books workshop slots and orders parts in advance. We built this kind of AI before for a Saudi fleet operator; it now recognises more than 70 vehicle parts.","لدى ساسكو رئيس تنفيذي جديد منذ 1 أغسطس 2026. ونتيجة مبكرة قوية: وكيل يتوقع أعطال القطع في الأسطول، ويحجز مواعيد الورش، ويطلب القطع مسبقاً. بنينا هذا النوع من الذكاء الاصطناعي لمشغّل أساطيل سعودي، وهو يتعرف اليوم على أكثر من 70 قطعة."],
 offer:[["scan-search",["What we build","ما نبنيه"],["A fleet and forecourt scan, then a maintenance agent","مسح للأسطول والمحطات، ثم وكيل صيانة"]],["shield-check",["How it is controlled","آلية التحكم"],["Workshop supervisors approve every job","يعتمد مشرفو الورش كل أمر عمل"]],["user-check",["What we need from you","ما نحتاجه منكم"],["Fleet data export, one workshop, a fleet manager","تصدير بيانات الأسطول، وورشة واحدة، ومدير أسطول"]],["calendar-check",["Timeline","الجدول الزمني"],["Set with you after discovery and our team's analysis, not assumed upfront","يُحدد معكم بعد مرحلة الاكتشاف وتحليل فريقنا، دون افتراض مسبق"]]],
