@@ -62,7 +62,7 @@ if(id=='next')h+=`<section class="s" id="next"><div class="wrap"><div class="nx 
 <a class="l" href="mailto:sultan@uvaiivs.com">${ic('mail','width:16px;height:16px')}<span dir="ltr">sultan@uvaiivs.com</span></a>${D.phones.map(p=>`<a class="l" href="tel:${p[1].replace(/\s/g,'')}">${ic('phone','width:16px;height:16px')}<span>${t(p[0])} · <span dir="ltr">${p[1]}</span></span></a>`).join('')}
 <a class="btn o" href="${MAIL()}" rel="noopener">${ic('video','width:16px;height:16px')}${t(["Book a video call","احجزوا اتصالاً مرئياً"])}</a></div></div></div></section>`;
 }
-h+=`<footer><div class="wrap"><span>${t(["Prepared by Dr. Mahmoud Sultan · UVAII Venture Studio, Dammam","إعداد: د. محمود سلطان · UVAII Venture Studio، الدمام"])}</span><span>${t(["Confidential. Prepared for ","سري. أُعدّ لـ "])}${t(D.name)}</span></div></footer>`;
+h+=`<footer><div class="wrap"><span>${t(["Prepared by Dr. Mahmoud Sultan · UVAII Venture Studio, Dammam","إعداد: د. محمود سلطان · UVAII Venture Studio، الدمام"])} · <a href="https://uvaiivs.com" target="_blank" rel="noopener" dir="ltr" style="color:inherit;font-weight:700">uvaiivs.com</a></span><span>${t(["Confidential. Prepared for ","سري. أُعدّ لـ "])}${t(D.name)}</span></div></footer>`;
 document.getElementById('root').innerHTML=h;bind()}
 function bind(){document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('uvaii-br-'+D.id,L)}catch(e){}page()});
 const pick=i=>{SEL=i;document.querySelectorAll('.mod').forEach(m=>m.classList.toggle('on',+m.dataset.m==i));const c=document.getElementById('clk');if(c)c.querySelector('svg').outerHTML=clock();bindClock()};
