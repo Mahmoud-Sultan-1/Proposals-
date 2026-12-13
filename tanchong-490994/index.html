@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Proposal and live demo · UVAII</title>
 <style>
 
@@ -368,7 +368,7 @@ html[dir=rtl] .tlbar i{background:linear-gradient(270deg,var(--a),#E8661C);margi
 .mqn{display:flex;justify-content:center;align-items:center;gap:6px;font-size:12.5px;color:var(--mut);font-weight:600;margin-top:8px}
 .sprog{position:fixed;top:0;inset-inline-start:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--a),#E8661C);z-index:200}html[dir=rtl] .sprog{transform-origin:right}
 @media(max-width:1080px){.wu{grid-template-columns:1fr}}
-@media(max-width:700px){.wst{grid-template-columns:1fr 1fr}.sti b{font-size:28px}.trio>div{min-width:60px}.tl{grid-template-columns:repeat(13,86px)}}
+@media(max-width:700px){.wst{grid-template-columns:1fr 1fr}.sti b{font-size:28px}.trio>div{min-width:60px}.tl{grid-template-columns:repeat(13,86px)}.tlbar{display:none!important}.tn:first-child:before{left:50%}.tn:last-child:before{right:50%}.tn:nth-child(13n+1):before{left:50%}.tn:nth-child(13n):before{right:50%}}
 
 @keyframes fup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .rv.in>*{animation:fup .7s cubic-bezier(.2,.8,.2,1) both}
@@ -376,14 +376,14 @@ html[dir=rtl] .tlbar i{background:linear-gradient(270deg,var(--a),#E8661C);margi
 .card,.kpi,.cs{transition:transform .25s,box-shadow .25s}.card:hover,.kpi:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(15,23,41,.28)}
 .eb svg{animation:ebp 3s ease-in-out infinite}@keyframes ebp{50%{transform:rotate(-8deg) scale(1.12)}}
 .btn.wa{background:#fff;color:#1b2536;border:1px solid #d6dbe4;margin-inline-start:10px}.btn.wa:hover{border-color:#E8661C;color:#E8661C}@media(max-width:600px){.btn.wa{margin:10px 0 0}}
-</style><!--fastload--><link rel="preload" href="/assets/fonts/InterE-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/PlexAr-400.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/fonts.css"><style>#boot{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#F5F6F9;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;color:#0F1729;text-align:center;padding:24px}#root:not(:empty)~#boot{display:none}#boot b{font-size:18px}#boot small{font-size:13px;color:#6B7488}#boot i{width:34px;height:34px;border-radius:50%;border:3px solid #FBD9C4;border-top-color:#E8661C;animation:bspin .8s linear infinite}@keyframes bspin{to{transform:rotate(360deg)}}</style></head><body>
+.tl .tlbar{display:none!important}.tl .tn:before{content:"";position:absolute;top:43px;left:-2px;right:-2px;height:3px;background:var(--a);opacity:.45;z-index:-1}.tl .tn:nth-child(13n+2):before{left:50%}.tl .tn:nth-child(13n+1):before,.tl .tn:last-child:before{right:50%}</style><!--fastload--><link rel="preload" href="/assets/fonts/InterE-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/PlexAr-400.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/fonts.css"><style>#boot{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#F5F6F9;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;color:#0F1729;text-align:center;padding:24px}#root:not(:empty)~#boot{display:none}#boot b{font-size:18px}#boot small{font-size:13px;color:#6B7488}#boot i{width:34px;height:34px;border-radius:50%;border:3px solid #FBD9C4;border-top-color:#E8661C;animation:bspin .8s linear infinite}@keyframes bspin{to{transform:rotate(360deg)}}</style></head><body>
 <header class="top" id="top"><div class="wrap topi">
 <div class="brand"><svg width="30" height="24" viewBox="0 0 195 156" role="img" aria-label="UVAII"><path d="M55 0H107V51L65 84V41H0Z" fill="#FE5300"/><path d="M194 0V54L65 155V102Z" fill="#FE5300"/></svg><span>uvaii</span><span class="x">×</span><span class="cl" id="cln"></span></div>
 <nav class="nav" id="nav"></nav><div class="sp"></div>
 <div class="lang"><button data-l="en">EN</button><button data-l="ar">عربي</button></div>
 <a class="btn o s" href="#next" id="tcta"></a>
 </div></header>
-<main id="root"></main><div id="boot"><svg width="50" height="40" viewBox="0 0 195 156" role="img" aria-label="UVAII"><path d="M55 0H107V51L65 84V41H0Z" fill="#FE5300"/><path d="M194 0V54L65 155V102Z" fill="#FE5300"/></svg><i></i><b>Opening your demo&hellip;</b><b dir="rtl">جارٍ فتح النموذج&hellip;</b><small>UVAII Venture Studio · Prepared by Dr. Mahmoud Sultan</small><noscript><small>Please open this page in your browser (Chrome, Safari or Edge) to see the interactive demo.</small></noscript></div>
+<main id="root"></main><div id="boot"><svg width="40" height="40" viewBox="0 0 26 26"><path d="M3 4h7l5 9-5 9H3l5-9z" fill="#E8661C"/><path d="M13 4h7l3 5.4-4.6 8.3z" fill="#F7A15A"/></svg><i></i><b>Opening your demo&hellip;</b><b dir="rtl">جارٍ فتح النموذج&hellip;</b><small>UVAII Venture Studio · Prepared by Dr. Mahmoud Sultan</small><noscript><small>Please open this page in your browser (Chrome, Safari or Edge) to see the interactive demo.</small></noscript></div>
 <div class="tourb" id="tour"></div>
 <script src="app.js" defer></script><script>setTimeout(function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})},2500)</script><!--uvaii-visit--><script>(function(){try{
 var q=location.search;if(q.indexOf('me=1')>-1){localStorage.setItem('uvaii_me','1')}
@@ -394,19 +394,43 @@ var k='sb_publishable_Xzxdi1N7Xo5r9dAuua-Hdg_PcIW8-4k';
 fetch('https://karghpqqduttulfcqyym.supabase.co/rest/v1/rpc/log_page_visit',{method:'POST',keepalive:true,
 headers:{'Content-Type':'application/json',apikey:k,Authorization:'Bearer '+k},
 body:JSON.stringify({p_slug:s,p_mobile:/Mobi|Android|iPhone/i.test(navigator.userAgent),p_ref:document.referrer||null})}).catch(function(){});
-}catch(e){}})();</script><!--uvaii-logos--><style>
+}catch(e){}})();</script><!--uvaii-logos3--><style>
 #uvlogos{background:#fff;border-top:1px solid #ECEEF3;border-bottom:1px solid #ECEEF3;padding:44px 20px 48px;text-align:center}
 #uvlogos h2{margin:0 0 6px;font-size:22px;font-weight:800;color:#0F1729;letter-spacing:-.01em}
 #uvlogos p{margin:0 auto 26px;max-width:620px;font-size:14px;color:#6B7488;line-height:1.6}
+#why .mq.uvl{-webkit-mask-image:none!important;mask-image:none!important;overflow:visible!important}
+#why .mq.uvl>*:not(.mqn):not(#uvlg){display:none!important}
+#uvlg{list-style:none;margin:6px 0 12px;padding:0;display:grid;grid-template-columns:repeat(9,1fr);gap:12px;align-items:center;animation:none!important;transform:none!important}
+#uvlg li{height:70px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #ECEEF3;border-radius:14px;padding:10px}
+#uvlg img{max-height:38px;max-width:100%;object-fit:contain}
+@media(max-width:900px){#uvlg{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:560px){#uvlg{grid-template-columns:repeat(3,1fr)}#uvlg li{height:60px}}
 #uvlogos ul{list-style:none;margin:0 auto;padding:0;max-width:1040px;display:grid;grid-template-columns:repeat(9,1fr);gap:14px;align-items:center}
 #uvlogos li{height:78px;display:flex;align-items:center;justify-content:center;background:#F7F8FA;border:1px solid #ECEEF3;border-radius:14px;padding:12px}
 #uvlogos img{max-height:42px;max-width:100%;object-fit:contain}
 html[dir=rtl] #uvlogos .en,html:not([dir=rtl]) #uvlogos .ar{display:none}
-@media(max-width:900px){#uvlogos ul{grid-template-columns:repeat(5,1fr)}}
-@media(max-width:560px){#uvlogos ul{grid-template-columns:repeat(3,1fr)}#uvlogos li{height:64px}}
+@media(max-width:900px){#why .mq.uvl{-webkit-mask-image:none!important;mask-image:none!important;overflow:visible!important}
+#why .mq.uvl>*:not(.mqn):not(#uvlg){display:none!important}
+#uvlg{list-style:none;margin:6px 0 12px;padding:0;display:grid;grid-template-columns:repeat(9,1fr);gap:12px;align-items:center;animation:none!important;transform:none!important}
+#uvlg li{height:70px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #ECEEF3;border-radius:14px;padding:10px}
+#uvlg img{max-height:38px;max-width:100%;object-fit:contain}
+@media(max-width:900px){#uvlg{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:560px){#uvlg{grid-template-columns:repeat(3,1fr)}#uvlg li{height:60px}}
+#uvlogos ul{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:560px){#why .mq.uvl{-webkit-mask-image:none!important;mask-image:none!important;overflow:visible!important}
+#why .mq.uvl>*:not(.mqn):not(#uvlg){display:none!important}
+#uvlg{list-style:none;margin:6px 0 12px;padding:0;display:grid;grid-template-columns:repeat(9,1fr);gap:12px;align-items:center;animation:none!important;transform:none!important}
+#uvlg li{height:70px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #ECEEF3;border-radius:14px;padding:10px}
+#uvlg img{max-height:38px;max-width:100%;object-fit:contain}
+@media(max-width:900px){#uvlg{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:560px){#uvlg{grid-template-columns:repeat(3,1fr)}#uvlg li{height:60px}}
+#uvlogos ul{grid-template-columns:repeat(3,1fr)}#uvlogos li{height:64px}}
 </style><script>(function(){
 var H='<section id="uvlogos"><h2><span class="en">Clients we have worked with</span><span class="ar">عملاء عملنا معهم</span></h2>'+
 '<p><span class="en">Strategy, software and AI projects UVAII has delivered for these organisations.</span><span class="ar">مشاريع استراتيجية وبرمجيات وذكاء اصطناعي نفّذتها UVAII لهذه الجهات.</span></p><ul><li><img src="/assets/logos/nissan.png" alt="Nissan" loading="lazy"></li><li><img src="/assets/logos/ey.png" alt="EY" loading="lazy"></li><li><img src="/assets/logos/totalenergies.png" alt="TotalEnergies" loading="lazy"></li><li><img src="/assets/logos/adidas.png" alt="Adidas" loading="lazy"></li><li><img src="/assets/logos/mrsool.png" alt="Mrsool" loading="lazy"></li><li><img src="/assets/logos/monshaat.png" alt="Monsha&#39;at" loading="lazy"></li><li><img src="/assets/logos/code.png" alt="CODE" loading="lazy"></li><li><img src="/assets/logos/hassanallam.png" alt="Hassan Allam Holding" loading="lazy"></li><li><img src="/assets/logos/giz.png" alt="GIZ" loading="lazy"></li></ul></section>';
-function put(){var f=document.querySelector('footer');if(!f||document.getElementById('uvlogos'))return;f.insertAdjacentHTML('beforebegin',H)}
+var G='<ul id="uvlg">'+H.split('<ul>')[1].split('</ul>')[0]+'</ul>';
+function put(){var mq=document.querySelector('#why .mq');
+if(mq){if(!document.getElementById('uvlg')){mq.classList.add('uvl');mq.insertAdjacentHTML('afterbegin',G)}return}
+var f=document.querySelector('footer');if(!f||document.getElementById('uvlogos'))return;f.insertAdjacentHTML('beforebegin',H)}
 new MutationObserver(put).observe(document.documentElement,{childList:true,subtree:true});put();
 })();</script></body></html>
