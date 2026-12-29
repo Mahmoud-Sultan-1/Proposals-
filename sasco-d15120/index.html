@@ -475,6 +475,70 @@ html[dir=rtl] .tlbar i{background:linear-gradient(270deg,var(--a),#FF5B25);margi
 .fl-cal>i.p{background:#fff;border:1.5px dashed #FF5B25;color:#C6471D}
 .fl-cal>em{font-style:normal;font-family:'DM Sans',sans-serif;font-size:11.5px;color:#505050;text-align:center}
 .fl-mini{opacity:.8}
+/* v2: cover visual */
+.vp.hv{padding:18px 18px 16px;overflow:hidden}
+.hvt{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.hvt span{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:#353535}
+.hvt span i{width:8px;height:8px;border-radius:50%;background:#FF5B25;box-shadow:0 0 0 0 rgba(255,91,37,.5);animation:hvdot 1.8s infinite}
+.hvt em{font-style:normal;font-family:'DM Sans',sans-serif;font-size:12px;color:#858585;background:#F4F4F4;padding:3px 9px;border-radius:999px}
+.hvs{position:relative;background:linear-gradient(180deg,#FFF6F2 0%,#fff 70%);border-radius:16px;padding:56px 6px 0;margin-bottom:12px}
+.hvs svg{display:block;width:100%;height:auto}
+.hvr{animation:hvroad .9s linear infinite}
+[dir=rtl] .hvr{animation-direction:reverse}
+.hvk{animation:hvbob 1.2s ease-in-out infinite}
+.hvp{transform-origin:136px 120px;animation:hvpulse 2s ease-out infinite}
+.hvp.d2{animation-delay:1s}
+.hvc{position:absolute;top:12px;inset-inline-start:14px;display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:9px 13px 9px 11px;box-shadow:0 10px 30px rgba(0,0,0,.10);border:1px solid #F0F0F0;opacity:0;animation:hvchip 8s infinite}
+.hvc.b{animation-delay:4s}
+.hvc i{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;flex:none;background:#FF5B25;color:#fff}
+.hvc.b i{background:#000}
+.hvc i svg{width:16px;height:16px}
+.hvc small{display:block;font-size:10.5px;color:#858585}
+.hvc b{font-size:13px;font-weight:600;color:#000;white-space:nowrap}
+.hvl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.hvl div{display:flex;flex-direction:column;align-items:flex-start;gap:7px;background:#F7F7F7;border-radius:12px;padding:11px 12px}
+.hvl i{width:28px;height:28px;border-radius:9px;background:#fff;display:grid;place-items:center;color:#FF5B25}
+.hvl i svg{width:15px;height:15px}
+.hvl b{font-size:12.5px;font-weight:600;line-height:1.3}
+@keyframes hvroad{to{stroke-dashoffset:-36}}
+@keyframes hvbob{50%{transform:translateY(-1.5px)}}
+@keyframes hvpulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+@keyframes hvchip{0%{opacity:0;transform:translateY(8px)}6%{opacity:1;transform:none}44%{opacity:1;transform:none}50%{opacity:0;transform:translateY(-6px)}100%{opacity:0}}
+@keyframes hvdot{0%{box-shadow:0 0 0 0 rgba(255,91,37,.5)}100%{box-shadow:0 0 0 10px rgba(255,91,37,0)}}
+/* v2: comparison */
+.cmp{margin-top:34px;background:#fff;border:1px solid #E9E9E9;border-radius:26px;padding:28px 30px;box-shadow:0 20px 50px rgba(0,0,0,.05)}
+.cmph{margin-bottom:18px}
+.cmph h3{font-size:24px;font-weight:600;margin:8px 0 0;letter-spacing:-.01em}
+.lane{display:grid;grid-template-columns:150px 1fr;grid-template-rows:auto auto;column-gap:22px;row-gap:12px;padding:18px 0;border-top:1px solid #F0F0F0}
+.lh b{display:block;font-size:17px;font-weight:600}
+.lh span{display:inline-block;margin-top:6px;font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:999px}
+.bad .lh span{background:#FFE6DD;color:#C6471D}
+.good .lh span{background:#1B1B1B;color:#fff}
+.ls{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;position:relative}
+.ls:before{content:"";position:absolute;top:21px;inset-inline:12%;height:2px;background:#E3E3E3}
+.ls div{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;opacity:0;transform:translateY(8px);transition:.5s;transition-delay:var(--d)}
+.cmp.in .ls div{opacity:1;transform:none}
+.ls i{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#fff;border:1.5px solid #E3E3E3;color:#505050}
+.bad .ls i{border-color:#FFC9B6;color:#C6471D;background:#FFF6F2}
+.good .ls i{background:#000;border-color:#000;color:#fff}
+.good .ls div:last-child i{background:#FF5B25;border-color:#FF5B25}
+.ls i svg{width:19px;height:19px}
+.ls small{font-size:12.5px;font-weight:500;color:#353535;line-height:1.35}
+.lb{grid-column:2;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
+.lb span{font-size:11.5px;color:#858585}
+.lb>div{height:10px;background:#F2F2F2;border-radius:6px;overflow:hidden}
+.lb>div i{display:block;height:100%;width:0;border-radius:6px;transition:width 1.4s cubic-bezier(.2,.7,.2,1) .6s}
+.cmp.in .lb>div i{width:var(--w)}
+.bad .lb i{background:linear-gradient(90deg,#FFB59C,#C6471D)}
+[dir=rtl] .bad .lb i{background:linear-gradient(270deg,#FFB59C,#C6471D)}
+.good .lb i{background:#FF5B25}
+.lb b{font-family:'DM Sans','IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:600;min-width:84px;text-align:end}
+.bad .lb b{color:#C6471D}
+/* v2: route map */
+.fl-map{display:block;width:100%;height:auto;max-height:150px;margin:2px auto 4px}
+.mpp{transform-box:fill-box;transform-origin:center;animation:hvpulse 1.8s ease-out infinite}
+@media(max-width:760px){.lane{grid-template-columns:1fr}.lb{grid-column:1}.ls{grid-template-columns:repeat(2,1fr)}.ls:before{display:none}.hvl{grid-template-columns:1fr}.hvc b{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.hvr,.hvk,.hvp,.mpp,.hvt span i{animation:none}.hvc{animation:none;opacity:1}.hvc.b{display:none}}
 </style><style id="jrc">
 .jr{gap:8px;margin:8px 0 10px}
 .jrs{flex-direction:row;align-items:center;gap:8px;padding:7px 10px;border-radius:12px;min-height:0}
@@ -577,7 +641,7 @@ let h=`<section class="cover"><div class="wrap cvi"><div class="rv">
 <h1>${t(C.h1a)} <span>${t(C.h1b)}</span></h1><p class="sub">${t(C.sub)}</p>
 <div class="offer"><h4>${t(["Our offer in one look","عرضنا في نظرة واحدة"])}</h4><div class="ofr">${O.map(o=>`<div><i>${ic(o[0])}</i><div><b>${t(o[1])}</b><span>${t(o[2])}</span></div></div>`).join('')}</div></div>
 <div class="cta"><a class="btn p" href="#demo">${ic('play')}${t(["Try the live demo","جرّبوا العرض الحي"])}</a><a class="btn g" href="#next">${ic('flag')}${t(["See our offer","اطلعوا على عرضنا"])}</a></div></div>
-<div class="vp rv"><h4>${t(C.vpH)}</h4>${C.vp.map(v=>`<div class="vpi"><i>${ic(v[0])}</i><div><b>${t(v[1])}</b><p>${t(v[2])}</p></div></div>`).join('')}<div class="vpb"><div><small>${t(C.vpb[0])}</small><b>${t(C.vpb[1])}</b></div><span>+</span><div><small>${t(C.vpb[2])}</small><b>${t(C.vpb[3])}</b></div></div></div></div></section>`;
+<div class="vp rv hv">${heroFleet()}<div class="vpb"><div><small>${t(C.vpb[0])}</small><b>${t(C.vpb[1])}</b></div><span>+</span><div><small>${t(C.vpb[2])}</small><b>${t(C.vpb[3])}</b></div></div></div></div></section>`;
 h+=`<section class="s" id="why"><div class="wrap"><div class="sh rv"><div class="eb">${ic('award')}${t(["Who we are","من نحن"])}</div><h2>${t(["The co-founder you didn't have","الشريك المؤسس الذي لم يكن لديك"])}</h2><p>${t(["UVAII is a Saudi venture studio that co-builds technology ventures with established business owners. Strategy, software and AI in one team; we share ownership and stay through growth.","UVAII استوديو مشاريع سعودي يبني مشاريع تقنية بالشراكة مع أصحاب الأعمال القائمة. الاستراتيجية والبرمجيات والذكاء الاصطناعي في فريق واحد؛ نتشارك الملكية ونبقى حتى النمو."])}</p></div>
 <div class="whoS rv">${[["90+",["projects since 2014","مشروعاً منذ 2014"]],["12",["years of work","عاماً من العمل"]],["8",["countries","دول"]],["8",["ventures in our studio today","مشاريع في الاستوديو اليوم"]]].map(s=>`<div><b dir="ltr">${s[0]}</b><span>${t(s[1])}</span></div>`).join('')}</div>
 <div class="whoW rv"><div class="whoF">${[["zalat",["Dr. Ahmad Zalat","د. أحمد زلط"],["Co-Founder and CEO","الشريك المؤسس والرئيس التنفيذي"],["Startup mentor at CODE · Best Entrepreneur Award 2023 · Chief Business Officer of Physical AI · DBA, International Business School of Scandinavia","مرشد الشركات الناشئة في مركز ريادة الأعمال الرقمية CODE · جائزة أفضل رائد أعمال 2023 · الرئيس التجاري لـPhysical AI · دكتوراه إدارة الأعمال من كلية الأعمال الدولية في إسكندنافيا"]],["mahmoud",["Dr. Mahmoud Sultan","د. محمود سلطان"],["Co-Founder and Chief Innovation Officer","الشريك المؤسس ورئيس الابتكار"],["Co-founded UVAII in 2017 · CEO of Physical AI · formerly EY, Nissan, the UN and the Clinton Foundation · DBA, International Business School of Scandinavia","شارك في تأسيس UVAII عام 2017 · الرئيس التنفيذي لـPhysical AI · سابقاً EY ونيسان والأمم المتحدة ومؤسسة كلينتون · دكتوراه إدارة الأعمال من كلية الأعمال الدولية في إسكندنافيا"]]].map(p=>`<div class="whoC"><img class="whoP" src="${LOGOS[p[0]]}" alt=""><div><b>${t(p[1])}</b><small>${t(p[2])}</small><em>${t(p[3])}</em></div></div>`).join('')}
@@ -591,7 +655,7 @@ h+=C.why?`<section class="s alt" id="whynow" style="padding:90px 0"><div class="
 <div class="why rv"><div class="sig"><div class="sgt"><span class="rad">${ic('radar')}</span><b>${t(["What we noticed","ما لاحظناه"])}</b><span class="srcp"><i>${ic('newspaper')}</i>${t(C.why.src)}</span></div>
 <div class="sigq"><span class="qm">“</span><u>${t(C.why.fact)}</u></div>
 <div class="chain"><div><i>${ic('radio-tower')}</i><small>${t(["The signal","الإشارة"])}</small><span>${t(["A move in your market","تحرّك في سوقكم"])}</span></div><div><i>${ic('gauge')}</i><small>${t(["The pressure","الضغط"])}</small><span>${t(["What it now demands","ما يتطلبه الآن"])}</span></div><div><i>${ic('sparkles')}</i><small>${t(["Our answer","إجابتنا"])}</small><span>${t(["A working demo, built for you","نموذج عملي بُني لكم"])}</span></div></div></div>
-<div class="wi">${C.why.imp.map((x,i)=>`<div class="wc"><i>${ic(x[0])}</i><em>0${i+1}</em><div><b>${t(x[1])}</b><p>${t(x[2])}</p></div></div>`).join('')}<a class="wgo" href="#demo"><i>${ic('play')}</i><div><b>${t(["See what we built for ","شاهدوا ما بنيناه لـ"])}${t(C.short)}</b><small>${t(["A live demo, ready to try","نموذج حي جاهز للتجربة"])}</small></div><span class="ar">${ic('arrow-right')}</span></a></div></div></div></section>`:'';
+<div class="wi">${C.why.imp.map((x,i)=>`<div class="wc"><i>${ic(x[0])}</i><em>0${i+1}</em><div><b>${t(x[1])}</b><p>${t(x[2])}</p></div></div>`).join('')}<a class="wgo" href="#demo"><i>${ic('play')}</i><div><b>${t(["See what we built for ","شاهدوا ما بنيناه لـ"])}${t(C.short)}</b><small>${t(["A live demo, ready to try","نموذج حي جاهز للتجربة"])}</small></div><span class="ar">${ic('arrow-right')}</span></a></div></div>${cmpBlock()}</div></section>`:'';
 h+=`<section class="s" id="demo"><div class="wrap"><div class="sh c rv"><div class="eb">${ic('mouse-pointer-click')}${t(["Live demo","العرض الحي"])}</div><h2>${t(C.demoH)}</h2><p>${t(C.demoP)}</p></div>
 <div class="mob">${ic('monitor')} ${t(["Best viewed on a laptop. On a phone, swipe the tabs below.","العرض أوضح على الحاسوب. على الجوال، مرّروا التبويبات أدناه."])}</div>
 <div class="dtool rv"><div class="rlw"><small>${t(["View the workspace as","اعرضوا مساحة العمل بصفتكم"])}</small><div class="roles" id="roles">${C.roles.map((r,i)=>`<button data-i="${i}">${ic(r.ic,'width:15px;height:15px')}<span><b>${t(r.n)}</b>${r.d?`<em>${t(r.d)}</em>`:''}</span></button>`).join('')}</div></div><button class="btn o s" id="tourgo">${ic('sparkles')}${t(["Start the 60-second tour","ابدؤوا الجولة في 60 ثانية"])}</button></div>
@@ -735,7 +799,7 @@ return`<div id="fh"><div class="vx-hd"><div><h3>${t(["Ostool Al Naqil · truck h
 <div class="vx-ov"><div><div class="vx-c" style="padding:0"><div class="vx-ch" style="padding:10px 13px 4px"><b>${t(["Trucks by risk","الشاحنات حسب الخطر"])}</b><small style="color:var(--mut);font-size:11px">${t(["Tap a truck to see why","اضغطوا على شاحنة لتروا السبب"])}</small></div>
 <table class="vx-t"><thead><tr><th>${t(["Truck","الشاحنة"])}</th><th>${t(["Route","المسار"])}</th><th>${t(["Health","الصحة"])}</th><th>${t(["Predicted issue","العطل المتوقع"])}</th><th>${t(["Status","الحالة"])}</th></tr></thead><tbody>
 ${rows.map(x=>{const i=FT.indexOf(x),c=fhs(x.hs),r=x.risk[0];return`<tr data-t="${i}"><td><div class="vx-vn"><i>${ic('truck')}</i><span><b dir="ltr">${x.id}</b><small>${t(FTY[x.ty])}</small></span></div></td><td><small>${t(x.rt[0])}</small></td><td><div class="vx-sb"><b dir="ltr" style="color:${c[0]}">${x.hs}</b><span><i style="width:${x.hs}%;background:${c[0]}"></i></span></div></td><td>${r?`<b style="font-size:12px;font-weight:600">${t([FPARTS[r[0]][0],FPARTS[r[0]][1]])}</b><br><small style="color:var(--mut)">${fdays(r[2])}</small>`:`<small style="color:var(--mut)">${t(["Nothing expected","لا شيء متوقع"])}</small>`}</td><td>${fst(c[1])}</td></tr>`}).join('')}</tbody></table></div></div>
-<div class="vx-ovr"><div class="vx-c"><div class="vx-ch"><b>${t(["Where the risk is","أين يقع الخطر"])}</b><span class="tag n">${t(["Trucks needing action, by depot","شاحنات تحتاج إجراء حسب الموقع"])}</span></div>${FDEP.map((d,i)=>{const n=FT.filter(x=>x.dp==i&&x.hs<75).length;return`<div class="vx-fn"><span>${t(d)}</span><div><i style="width:${n/3*100}%;background:${n>1?'#FF5B25':'#353535'}"></i></div><b dir="ltr">${n}</b><em></em></div>`}).join('')}</div>
+<div class="vx-ovr"><div class="vx-c"><div class="vx-ch"><b>${t(["Where the risk is","أين يقع الخطر"])}</b><span class="tag n">${t(["Live routes","المسارات الآن"])}</span></div>${routeMap()}</div>
 <div class="vx-c vx-ai"><div class="vx-ch"><b>${ic('sparkles','width:15px;height:15px;color:#FF5B25')} ${t(["Fleet agent","وكيل الأسطول"])}</b><span class="tag o">${t([`${fpend()} decisions today`,`${fpend()} قرارات اليوم`])}</span></div>
 ${[["alert-triangle","#C6471D",["TN-1042: brakes, about 6 days left","TN-1042: الفرامل، بقي نحو 6 أيام"],["Order ready for Sunday 07:00, before the Qassim trip.","أمر العمل جاهز للأحد 07:00، قبل رحلة القصيم."],["Review","مراجعة"],2,0],["gauge","#8E3315",["TN-0877: turbocharger wearing","TN-0877: تآكل في الشاحن التوربيني"],["Part not in Dammam stock. Order today to keep the slot.","القطعة غير متوفرة في مستودع الدمام. اطلبوها اليوم للحفاظ على الموعد."],["See forecast","عرض التوقع"],1,1],["calendar-check","#1B1B1B",["Hajj season plan","خطة موسم الحج"],["12 trucks on the Makkah routes are due for checks before the season.","12 شاحنة على مسارات مكة تحتاج فحصاً قبل الموسم."],["Plan bays","خطط المسارات"],3,3]].map(a=>`<div class="vx-in"><i style="color:${a[1]}">${ic(a[0])}</i><div><b>${t(a[2])}</b><p>${t(a[3])}</p><button class="vx-lk" data-go="${a[5]}" data-tk="${a[6]}">${t(a[4])} ${ic('arrow-right','width:12px;height:12px')}</button></div></div>`).join('')}</div></div></div></div>`},
 /* 1 · FORECAST */
@@ -791,6 +855,28 @@ document.getElementById('rej').onclick=()=>toast(t(["Rejected orders go back to 
 ()=>{const b=document.getElementById('ordp');if(b)b.onclick=()=>{FPARTS_ORD=true;FO.forEach(o=>{if(o.p==1)o.stock=1});toast(t(["Ordered from the approved supplier. Arrives before the Dammam slot.","طُلبت من المورد المعتمد، وتصل قبل موعد ورشة الدمام."]));app()}},
 ()=>{document.getElementById('memo').onclick=()=>{const L2=[["Pilot fleet: 200 tankers in Riyadh and Dammam.","أسطول التجربة: 200 صهريج في الرياض والدمام."],["Surprise breakdowns: 9 this month, against a baseline of 14.","الأعطال المفاجئة: 9 هذا الشهر مقابل خط أساس 14."],["72% of repairs were planned between trips.","72% من الإصلاحات جُدولت بين الرحلات."],["Most prevented failures: brakes and tyres.","أكثر الأعطال التي تم منعها: الفرامل والإطارات."],["Next step: extend to the Jeddah depot before Hajj season.","الخطوة التالية: التوسع إلى موقع جدة قبل موسم الحج."]];const box=document.getElementById('memoT');box.innerHTML='';let i=0;const add=()=>{if(i>=L2.length){toast(t(["Report drafted. Ready to send.","تمت كتابة التقرير وهو جاهز للإرسال."]));return}const p=document.createElement('p');p.innerHTML=`${ic('check','width:13px;height:13px;color:#1B1B1B')} ${t(L2[i])}`;p.className='in';box.appendChild(p);i++;setTimeout(add,380)};add()}}];
 const FBAN=[[["Every truck, scored from its own data","كل شاحنة بدرجة من بياناتها"],["The agent reads sensors and workshop history after every trip and gives each truck a health score. Trucks that need action rise to the top.","يقرأ الوكيل الحساسات وسجل الورشة بعد كل رحلة ويعطي كل شاحنة درجة صحة، والشاحنات التي تحتاج إجراء تظهر في الأعلى."],["Used by the fleet manager","يستخدمها مدير الأسطول"]],[["Which part, and when","أي قطعة، ومتى"],["For each truck, the chance each part fails and how many days are left, with the signals behind it.","لكل شاحنة، احتمال تعطل كل قطعة وكم يوماً بقي لها، مع الإشارات التي يستند إليها التوقع."],["Used by the fleet manager","يستخدمها مدير الأسطول"]],[["The agent prepares, your supervisor decides","الوكيل يجهّز ومشرفكم يقرر"],["Each work order arrives complete: part, workshop, slot and downtime. Nothing is executed until a SASCO supervisor approves it.","يصل كل أمر عمل مكتملاً: القطعة والورشة والموعد ومدة التوقف، ولا يُنفَّذ شيء قبل اعتماد مشرف من ساسكو."],["Used by workshop supervisors","يستخدمها مشرفو الورش"]],[["Slot booked, part ready","الموعد محجوز والقطعة جاهزة"],["Repairs are placed between trips, and missing parts are ordered so they arrive before the truck.","تُوضع الإصلاحات بين الرحلات، وتُطلب القطع الناقصة لتصل قبل الشاحنة."],["Used by workshops and stores","تستخدمها الورش والمستودعات"]],[["The result, before and after","النتيجة، قبل وبعد"],["Surprise breakdowns, planned repairs and availability, measured every week against the baseline.","الأعطال المفاجئة والإصلاحات المجدولة والجاهزية، تُقاس كل أسبوع مقابل خط الأساس."],["For executive management","للإدارة التنفيذية"]]];
+/* ---------- cover visual + comparison (v2) ---------- */
+function heroFleet(){return`<div class="hvt"><span><i></i>${t(["Live preview","معاينة حية"])}</span><em dir="ltr">TN-1042</em></div>
+<div class="hvs"><svg viewBox="0 0 420 165" aria-hidden="true"><defs><linearGradient id="tk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#505050"/><stop offset=".45" stop-color="#1B1B1B"/><stop offset="1" stop-color="#000"/></linearGradient></defs>
+<rect x="0" y="122" width="420" height="34" rx="6" fill="#EFEFEF"/><line class="hvr" x1="0" y1="139" x2="420" y2="139" stroke="#BABABA" stroke-width="3" stroke-dasharray="20 16"/>
+<g class="hvk"><rect x="58" y="106" width="270" height="10" rx="3" fill="#353535"/><rect x="70" y="50" width="196" height="58" rx="29" fill="url(#tk)"/><rect x="92" y="58" width="150" height="6" rx="3" fill="#fff" opacity=".18"/><rect x="70" y="84" width="196" height="5" fill="#FF5B25" opacity=".9"/>
+<path d="M272 62h40c8 0 14 4 17 11l9 19v18h-66z" fill="#FF5B25"/><path d="M300 69h12c4 0 7 2 9 6l6 12h-27z" fill="#fff" opacity=".9"/><rect x="272" y="96" width="66" height="4" fill="#C6471D"/>
+${[96,136,300].map(x=>`<circle cx="${x}" cy="120" r="14" fill="#1B1B1B" stroke="#fff" stroke-width="3"/><circle cx="${x}" cy="120" r="4.5" fill="#9F9F9F"/>`).join('')}</g>
+<circle class="hvp" cx="136" cy="120" r="14" fill="none" stroke="#FF5B25" stroke-width="2.5"/><circle class="hvp d2" cx="136" cy="120" r="14" fill="none" stroke="#FF5B25" stroke-width="2.5"/></svg>
+<div class="hvc a"><i>${ic('alert-triangle')}</i><div><small>${t(["Agent warning","تنبيه الوكيل"])}</small><b>${t(["Brakes · 82% · about 6 days left","الفرامل · 82% · بقي نحو 6 أيام"])}</b></div></div>
+<div class="hvc b"><i>${ic('check')}</i><div><small>${t(["Approved by the supervisor","اعتمده المشرف"])}</small><b>${t(["Sunday 07:00 · part reserved","الأحد 07:00 · القطعة محجوزة"])}</b></div></div></div>
+<div class="hvl">${C.vp.map(v=>`<div><i>${ic(v[0])}</i><b>${t(v[1])}</b></div>`).join('')}</div>`}
+function cmpBlock(){const A=[["alert-triangle",["Breaks down on the road","عطل مفاجئ على الطريق"]],["truck",["Towed to a workshop","سحب الشاحنة إلى الورشة"]],["package",["Waits for the part","انتظار القطعة"]],["clock",["Late delivery, customer waiting","رحلة متأخرة وعميل ينتظر"]]],B=[["activity",["Warning 6 days ahead","تنبيه قبل 6 أيام"]],["file-check",["Order approved by the supervisor","أمر عمل يعتمده المشرف"]],["package",["Part ready in the warehouse","القطعة جاهزة في المستودع"]],["calendar-check",["Repaired between trips","إصلاح بين الرحلتين"]]];
+const lane=(c,ttl,st,tm,w,L2)=>`<div class="lane ${c}"><div class="lh"><b>${t(ttl)}</b><span>${t(st)}</span></div><div class="ls">${L2.map((s,i)=>`<div style="--d:${i*.25}s"><i>${ic(s[0])}</i><small>${t(s[1])}</small></div>`).join('')}</div><div class="lb"><span>${t(["Truck stopped","توقف الشاحنة"])}</span><div><i style="--w:${w}%"></i></div><b>${t(tm)}</b></div></div>`;
+return`<div class="cmp rv"><div class="cmph"><span class="eb">${ic('route','width:14px;height:14px')}${t(["One truck, two outcomes","شاحنة واحدة ونتيجتان"])}</span><h3>${t(["The brakes on a tanker fail on the Qassim road","فرامل صهريج تتعطل على طريق القصيم"])}</h3></div>
+${lane('bad',["Today","اليوم"],["Surprise breakdown","عطل مفاجئ"],["about 3 days","نحو 3 أيام"],100,A)}${lane('good',["With the agent","مع الوكيل"],["Planned repair","إصلاح مجدول"],["5 hours","5 ساعات"],7,B)}</div>`}
+function routeMap(){const P={jed:[42,132],mak:[66,146],hai:[128,30],qas:[146,58],ruh:[190,100],khj:[200,124],dmm:[268,78],jub:[262,52]};const N={jed:["Jeddah","جدة"],mak:["Makkah","مكة"],hai:["Hail","حائل"],qas:["Qassim","القصيم"],ruh:["Riyadh","الرياض"],khj:["Al Kharj","الخرج"],dmm:["Dammam","الدمام"],jub:["Jubail","الجبيل"]};
+const R=[["ruh","qas",2,"TN-1042"],["dmm","ruh",2,"TN-0877"],["jed","mak",1,"TN-1310"],["ruh","khj",1,"TN-0931"],["qas","hai",0,"TN-1188"],["dmm","jub",0,"TN-0702"]];const col=s=>s==2?'#FF5B25':s==1?'#8E3315':'#858585';
+return`<svg class="fl-map" viewBox="0 0 310 170"><defs><pattern id="dg" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#E3E3E3"/></pattern></defs><rect width="310" height="170" rx="12" fill="url(#dg)"/>
+${R.map(r=>{const a=P[r[0]],b=P[r[1]];return`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${col(r[2])}" stroke-width="${r[2]==2?3:2}" stroke-linecap="round" ${r[2]?'':'stroke-dasharray="4 5"'} opacity="${r[2]?1:.6}"/>`}).join('')}
+${Object.keys(P).map(k=>`<circle cx="${P[k][0]}" cy="${P[k][1]}" r="4" fill="#fff" stroke="#1B1B1B" stroke-width="1.6"/><text x="${P[k][0]+(k=='jed'?-6:k=='ruh'?-14:0)}" y="${P[k][1]+(k=='mak'||k=='khj'?16:-8)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="#353535">${t(N[k])}</text>`).join('')}
+${R.filter(r=>r[2]).map(r=>{const a=P[r[0]],b=P[r[1]],x=(a[0]+b[0])/2,y=(a[1]+b[1])/2;return`<g><circle cx="${x}" cy="${y}" r="6.5" fill="${col(r[2])}" stroke="#fff" stroke-width="2"/>${r[2]==2?`<circle class="mpp" cx="${x}" cy="${y}" r="6.5" fill="none" stroke="#FF5B25" stroke-width="2"/>`:''}</g>`}).join('')}</svg>
+<div class="vx-lg"><span><i style="background:#FF5B25"></i>${t(["Needs action","تحتاج إجراء"])}</span><span><i style="background:#8E3315"></i>${t(["Watch","تحت المراقبة"])}</span><span><i style="background:#858585"></i>${t(["Healthy","سليمة"])}</span></div>`}
 
 TSEL=TL.length-1;
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('uvaii-lang-'+C.id,L)}catch(e){}page()});
